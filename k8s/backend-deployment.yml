@@ -22,7 +22,7 @@ spec:
 
       - name: backend
 
-        image: sachin139/wms-backend:latest
+        image: sachin139/wms-backend:e665c0097d00e324a2189676ae60e9b04050e2a5
 
         imagePullPolicy: Always
 
