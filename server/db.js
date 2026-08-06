@@ -1,11 +1,11 @@
 const Pool= require("pg").Pool;
 
 const pool=new Pool({
-    user:"postgres",
-    password:"aravind123", //YOUR PASSWORD
-    host:"localhost",
-    port:5432,
-    database:"Warehouses"
+    host: process.env.DB_HOST || "postgres",
+    user: process.env.DB_USER || "postgres",
+    password: process.env.DB_PASSWORD || "password",
+    database: process.env.DB_NAME || "warehouse",
+    port: process.env.DB_PORT || 5432
 });
 
 module.exports=pool;
