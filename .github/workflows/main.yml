@@ -72,11 +72,11 @@ jobs:
         
       - name: Update Backend Image Tag
         run: |
-          sed -i "s|image: .*wms-backend:.*|image: $DOCKER_USERNAME/wms-backend:${{ github.sha }}|g" k8s/backend-deployment.yaml
+          sed -i "s|image: .*wms-backend:.*|image: $DOCKER_USERNAME/wms-backend:${{ github.sha }}|g" k8s/backend-deployment.yml
 
       - name: Update Frontend Image Tag
         run: |
-          sed -i "s|image: .*wms-frontend:.*|image: $DOCKER_USERNAME/wms-frontend:${{ github.sha }}|g" k8s/frontend-deployment.yaml
+          sed -i "s|image: .*wms-frontend:.*|image: $DOCKER_USERNAME/wms-frontend:${{ github.sha }}|g" k8s/frontend-deployment.yml
 
       - name: Commit Updated Manifests
         run: |
