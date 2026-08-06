@@ -22,7 +22,7 @@ spec:
 
       - name: frontend
 
-        image: sachin139/wms-frontend:e665c0097d00e324a2189676ae60e9b04050e2a5
+        image: sachin139/wms-frontend:0d76751f85103487099f117d21953a32bb3c2ca4
 
         imagePullPolicy: Always
 
